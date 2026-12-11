@@ -1,0 +1,18 @@
+/* Design tokens. Colors (rust, charcoal, paper, glow) are used as full surfaces. */
+:root{
+  --papir:#F4F1EA; --leire:#E7E1D5; --blekk:#16191C; --kull:#1E2326; --kull2:#2E3438;
+  --grafitt:#5A5F63; --sand:#B9B2A5; --rust:#8A3A22; --glo:#D99A78;
+
+  --vis:"Space Mono",ui-monospace,monospace;      /* all large text */
+  --mono:"IBM Plex Mono",ui-monospace,monospace;   /* everything else */
+
+  /* letter-spacing by size: tight on large text, slightly open on small text */
+  --sp-kjempe:-.06em; --sp-display:-.045em; --sp-h2:-.035em; --sp-h3:-.02em; --sp-brod:0; --sp-liten:.02em; --sp-etikett:.08em;
+  --lh-kjempe:.8; --lh-display:.9; --lh-h3:1.15; --lh-brod:1.55;
+
+  --ease:cubic-bezier(.16,1,.3,1);     /* ease-out, no overshoot */
+  --ease-inn:cubic-bezier(.7,0,.84,0); /* mirrored curve, for the return motion */
+  --pad:clamp(1rem,2.5vw,2rem);
+  --luft:clamp(4rem,9vw,8rem);
+  --strek:2px;
+}
